@@ -1,0 +1,1945 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Кухарчук Руслан Игоревич | Юридическая защита «Антигравити»</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Экстренная юридическая защита, вывод бизнеса и частных лиц из критических ситуаций, защита активов, блокирование административного и силового давления от адвоката Кухарчука Руслана Игоревича.">
+  <meta name="keywords" content="Кухарчук Руслан Игоревич, Антигравити, юридическая защита, защита активов, антикризисный адвокат, адвокат Молдова, правовое давление, уголовная защита бизнеса">
+  <meta name="author" content="Кухарчук Руслан Игоревич">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Кухарчук Руслан Игоревич | Юридическая защита «Антигравити»">
+  <meta property="og:description" content="Профессиональное преодоление правового давления, защита активов и вывод бизнеса из критических ситуаций.">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+
+  <style>
+    /* -------------------------------------------------------------
+       1. DESIGN SYSTEM & VARIABLE DEFINITIONS
+       ------------------------------------------------------------- */
+    :root {
+      /* Palette: Ultra-premium dark theme with deep electric-violet & gold highlights */
+      --bg-primary: #080A10;       /* Rich space black */
+      --bg-secondary: #0F131F;     /* Deep charcoal navy */
+      --bg-tertiary: #171D2F;      /* Lighter navy for cards */
+      
+      --text-primary: #F8FAFC;     /* Slate 50 */
+      --text-secondary: #E2E8F0;   /* Slate 200 */
+      --text-muted: #94A3B8;       /* Slate 400 */
+      --text-dimmed: #64748B;      /* Slate 500 */
+      
+      /* Glowing color accents for "Antigravity" concept */
+      --accent-primary: #6366F1;   /* Indigo 500 */
+      --accent-cyan: #06B6D4;      /* Cyan 500 */
+      --accent-gold: #D4AF37;      /* Noble Gold */
+      
+      --gradient-accent: linear-gradient(135deg, #6366F1 0%, #3B82F6 50%, #06B6D4 100%);
+      --gradient-dark: linear-gradient(180deg, #080A10 0%, #0F131F 100%);
+      --gradient-card: linear-gradient(145deg, rgba(23, 29, 47, 0.7) 0%, rgba(15, 19, 31, 0.4) 100%);
+      --gradient-gold: linear-gradient(135deg, #D4AF37 0%, #F5D061 100%);
+      
+      /* Semantic colors */
+      --color-danger: #EF4444;     /* Red 500 */
+      --color-warning: #F59E0B;    /* Amber 500 */
+      --color-success: #10B981;    /* Emerald 500 */
+      
+      /* Glassmorphism & Borders */
+      --border-thin: rgba(255, 255, 255, 0.06);
+      --border-hover: rgba(99, 102, 241, 0.35);
+      --glass-bg: rgba(15, 19, 31, 0.75);
+      --shadow-glow: 0 0 25px rgba(99, 102, 241, 0.15);
+      --shadow-button-glow: 0 4px 20px rgba(99, 102, 241, 0.4);
+      --shadow-gold-glow: 0 4px 20px rgba(212, 175, 55, 0.3);
+      
+      /* Typography */
+      --font-primary: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      --font-display: 'Outfit', 'Inter', sans-serif;
+      
+      /* Transitions */
+      --transition-fast: 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+      --transition-normal: 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+      --transition-slow: 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    /* -------------------------------------------------------------
+       2. BASE RESET & GLOBALS
+       ------------------------------------------------------------- */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+      -webkit-text-size-adjust: 100%;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      font-family: var(--font-primary);
+      line-height: 1.6;
+      overflow-x: hidden;
+      position: relative;
+      background-image: var(--gradient-dark);
+    }
+
+    /* Background Ambient Glowing Orbs */
+    .glow-orb {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(140px);
+      z-index: 0;
+      pointer-events: none;
+      opacity: 0.15;
+      will-change: transform;
+    }
+
+    .orb-1 {
+      top: 5%;
+      left: 10%;
+      width: 45vw;
+      height: 45vw;
+      background: var(--gradient-accent);
+      animation: pulseOrb 20s infinite alternate ease-in-out;
+    }
+
+    .orb-2 {
+      top: 45%;
+      right: -5%;
+      width: 40vw;
+      height: 40vw;
+      background: radial-gradient(circle, var(--accent-primary) 0%, transparent 70%);
+      animation: pulseOrb 25s infinite alternate-reverse ease-in-out;
+    }
+
+    .orb-3 {
+      bottom: 5%;
+      left: 15%;
+      width: 35vw;
+      height: 35vw;
+      background: radial-gradient(circle, var(--accent-cyan) 0%, transparent 70%);
+      animation: pulseOrb 18s infinite alternate ease-in-out;
+    }
+
+    @keyframes pulseOrb {
+      0% { transform: translate3d(0, 0, 0) scale(1); opacity: 0.12; }
+      100% { transform: translate3d(5%, 8%, 0) scale(1.15); opacity: 0.22; }
+    }
+
+    /* Selection Styles */
+    ::selection {
+      background-color: var(--accent-primary);
+      color: var(--text-primary);
+    }
+
+    /* Typography Utilities */
+    h1, h2, h3, h4, h5, h6 {
+      font-family: var(--font-display);
+      font-weight: 600;
+      line-height: 1.25;
+      color: var(--text-primary);
+    }
+
+    p {
+      color: var(--text-secondary);
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+      transition: var(--transition-fast);
+    }
+
+    img, svg {
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+
+    /* Container layout */
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+      position: relative;
+      z-index: 2;
+    }
+
+    section {
+      padding: 6.5rem 0;
+      position: relative;
+    }
+
+    /* Buttons & Interactive Elements */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1.125rem 2.25rem;
+      border-radius: 9999px;
+      font-family: var(--font-display);
+      font-weight: 600;
+      font-size: 1.05rem;
+      cursor: pointer;
+      transition: all var(--transition-normal);
+      border: none;
+      position: relative;
+      overflow: hidden;
+      gap: 0.75rem;
+      text-align: center;
+    }
+
+    .btn-primary {
+      background: var(--gradient-accent);
+      color: var(--text-primary);
+      box-shadow: var(--shadow-button-glow);
+    }
+
+    .btn-primary::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(135deg, #06B6D4 0%, #3B82F6 50%, #6366F1 100%);
+      opacity: 0;
+      transition: opacity var(--transition-normal);
+      z-index: 1;
+      border-radius: 9999px;
+    }
+
+    .btn-primary:hover::before {
+      opacity: 1;
+    }
+
+    .btn-primary > * {
+      position: relative;
+      z-index: 2;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 30px rgba(99, 102, 241, 0.6);
+    }
+
+    .btn-secondary {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--border-thin);
+      color: var(--text-primary);
+      backdrop-filter: blur(12px);
+    }
+
+    .btn-secondary:hover {
+      background: rgba(255, 255, 255, 0.08);
+      border-color: var(--border-hover);
+      transform: translateY(-3px);
+    }
+
+    .btn-gold {
+      background: var(--gradient-gold);
+      color: #000;
+      box-shadow: var(--shadow-gold-glow);
+      font-weight: 700;
+    }
+
+    .btn-gold:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 30px rgba(212, 175, 55, 0.5);
+    }
+
+    /* Mobile tap target compliance */
+    @media (max-width: 768px) {
+      .btn {
+        width: 100%;
+        padding: 1.25rem 2rem;
+        min-height: 3.5rem; /* Min 56px height for great touch targets */
+      }
+    }
+
+    /* Section Headers */
+    .section-header {
+      text-align: center;
+      margin-bottom: 4rem;
+      max-width: 700px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .section-tag {
+      font-family: var(--font-display);
+      text-transform: uppercase;
+      font-size: 0.85rem;
+      font-weight: 600;
+      letter-spacing: 0.15em;
+      color: var(--accent-cyan);
+      display: inline-block;
+      margin-bottom: 0.75rem;
+      background: rgba(6, 182, 212, 0.1);
+      padding: 0.35rem 0.85rem;
+      border-radius: 9999px;
+      border: 1px solid rgba(6, 182, 212, 0.2);
+    }
+
+    .section-title {
+      font-size: 2.5rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 1.25rem;
+      background: linear-gradient(135deg, #FFFFFF 0%, #D8E2EF 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .section-desc {
+      font-size: 1.15rem;
+      color: var(--text-muted);
+    }
+
+    @media (max-width: 768px) {
+      .section-title {
+        font-size: 2rem;
+      }
+      .section-desc {
+        font-size: 1rem;
+      }
+    }
+
+    /* -------------------------------------------------------------
+       3. NAVIGATION BAR
+       ------------------------------------------------------------- */
+    .header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 100;
+      backdrop-filter: blur(16px) saturate(180%);
+      background-color: rgba(8, 10, 16, 0.8);
+      border-bottom: 1px solid var(--border-thin);
+      transition: all var(--transition-normal);
+    }
+
+    .header-scrolled {
+      padding: 0.75rem 0;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+      background-color: rgba(8, 10, 16, 0.95);
+    }
+
+    .nav-container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      height: 4.5rem;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+      font-family: var(--font-display);
+      text-decoration: none;
+    }
+
+    .logo-photo {
+      width: 2.75rem;
+      height: 2.75rem;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 1.5px solid var(--accent-cyan);
+      box-shadow: 0 0 12px rgba(6, 182, 212, 0.25);
+      transition: border-color var(--transition-fast), transform var(--transition-fast);
+    }
+
+    .logo:hover .logo-photo {
+      border-color: var(--accent-gold);
+      transform: scale(1.05);
+    }
+
+    .logo-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.2;
+    }
+
+    .logo-initials {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      letter-spacing: -0.01em;
+    }
+
+    .logo-brand {
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      color: var(--accent-cyan);
+      text-transform: uppercase;
+      margin-top: 0.1rem;
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 1.5rem;
+    }
+
+    .nav-phone {
+      font-weight: 500;
+      color: var(--text-secondary);
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .nav-phone:hover {
+      color: var(--accent-cyan);
+    }
+
+    .nav-btn {
+      padding: 0.65rem 1.25rem;
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 768px) {
+      .nav-phone {
+        display: none;
+      }
+      .nav-btn {
+        display: none;
+      }
+    }
+
+    /* -------------------------------------------------------------
+       4. HERO SECTION
+       ------------------------------------------------------------- */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      padding-top: 7rem;
+      padding-bottom: 4rem;
+      overflow: hidden;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 4rem;
+      align-items: center;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 5;
+    }
+
+    .hero-tagline {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      font-family: var(--font-display);
+      font-size: 0.9rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent-gold);
+      margin-bottom: 1.5rem;
+    }
+
+    .hero-tagline-photo {
+      width: 1.75rem;
+      height: 1.75rem;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 1px solid var(--accent-gold);
+      box-shadow: 0 0 8px rgba(212, 175, 55, 0.3);
+    }
+
+    .hero-title {
+      font-size: 3.5rem;
+      font-weight: 800;
+      line-height: 1.15;
+      letter-spacing: -0.03em;
+      margin-bottom: 1.5rem;
+      background: linear-gradient(135deg, #FFFFFF 0%, #A5B4FC 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero-subtitle {
+      font-family: var(--font-display);
+      font-size: 1.75rem;
+      font-weight: 600;
+      color: var(--accent-cyan);
+      margin-bottom: 1.5rem;
+      letter-spacing: -0.01em;
+    }
+
+    .hero-desc {
+      font-size: 1.2rem;
+      color: var(--text-secondary);
+      margin-bottom: 2.5rem;
+      max-width: 600px;
+    }
+
+    .hero-cta-group {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+      margin-bottom: 3rem;
+    }
+
+    .hero-stats {
+      display: flex;
+      gap: 2.5rem;
+      border-top: 1px solid var(--border-thin);
+      padding-top: 2rem;
+    }
+
+    .stat-item {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .stat-number {
+      font-family: var(--font-display);
+      font-size: 2rem;
+      font-weight: 800;
+      color: var(--text-primary);
+      line-height: 1;
+      margin-bottom: 0.25rem;
+      background: linear-gradient(135deg, #FFFFFF 0%, #94A3B8 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .stat-label {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    /* Hero Visual Element (Antigravity Visualization) */
+    .hero-visual {
+      position: relative;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 450px;
+    }
+
+    .antigravity-globe-wrapper {
+      position: relative;
+      width: 300px;
+      height: 300px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .globe-grid {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      border: 1px dashed rgba(99, 102, 241, 0.2);
+      animation: rotateGlobe 40s linear infinite;
+    }
+
+    .globe-grid::before {
+      content: '';
+      position: absolute;
+      top: -1px; left: -1px; right: -1px; bottom: -1px;
+      border-radius: 50%;
+      border: 1px solid rgba(6, 182, 212, 0.1);
+      transform: rotateX(60deg);
+    }
+
+    .globe-grid::after {
+      content: '';
+      position: absolute;
+      top: -1px; left: -1px; right: -1px; bottom: -1px;
+      border-radius: 50%;
+      border: 1px solid rgba(212, 175, 55, 0.1);
+      transform: rotateY(60deg);
+    }
+
+    .globe-core {
+      width: 120px;
+      height: 120px;
+      background: radial-gradient(circle, rgba(99, 102, 241, 0.9) 0%, rgba(6, 182, 212, 0.6) 100%);
+      border-radius: 50%;
+      box-shadow: 0 0 50px rgba(99, 102, 241, 0.5), inset 0 0 20px rgba(255, 255, 255, 0.4);
+      animation: floatGlobe 6s ease-in-out infinite;
+      position: relative;
+      z-index: 2;
+    }
+
+    .floating-card-1, .floating-card-2 {
+      position: absolute;
+      background: rgba(23, 29, 47, 0.85);
+      border: 1px solid var(--border-thin);
+      padding: 0.85rem 1.25rem;
+      border-radius: 12px;
+      backdrop-filter: blur(8px);
+      box-shadow: var(--shadow-glow);
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: var(--text-primary);
+      z-index: 3;
+      white-space: nowrap;
+    }
+
+    .floating-card-1 {
+      top: 15%;
+      left: -10%;
+      animation: floatWidget1 5s ease-in-out infinite;
+    }
+
+    .floating-card-2 {
+      bottom: 15%;
+      right: -10%;
+      animation: floatWidget2 7s ease-in-out infinite alternate;
+    }
+
+    @keyframes rotateGlobe {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+
+    @keyframes floatGlobe {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-15px); }
+    }
+
+    @keyframes floatWidget1 {
+      0%, 100% { transform: translateY(0) rotate(1deg); }
+      50% { transform: translateY(-12px) rotate(-1deg); }
+    }
+
+    @keyframes floatWidget2 {
+      0%, 100% { transform: translateY(0) rotate(-2deg); }
+      50% { transform: translateY(-18px) rotate(2deg); }
+    }
+
+    @media (max-width: 1024px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+        text-align: center;
+      }
+      .hero-content {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+      .hero-desc {
+        margin-left: auto;
+        margin-right: auto;
+      }
+      .hero-cta-group {
+        justify-content: center;
+      }
+      .hero-stats {
+        justify-content: center;
+        width: 100%;
+      }
+      .hero-visual {
+        height: 350px;
+        order: -1;
+      }
+      .antigravity-globe-wrapper {
+        width: 250px;
+        height: 250px;
+      }
+      .globe-core {
+        width: 100px;
+        height: 100px;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .hero-title {
+        font-size: 2.5rem;
+      }
+      .hero-subtitle {
+        font-size: 1.4rem;
+      }
+      .hero-desc {
+        font-size: 1.05rem;
+      }
+      .hero-stats {
+        gap: 1.5rem;
+      }
+      .stat-number {
+        font-size: 1.6rem;
+      }
+    }
+
+    /* -------------------------------------------------------------
+       5. PAIN POINTS SECTION (ЗЕМНОЕ ПРИТЯЖЕНИЕ ПРОБЛЕМ)
+       ------------------------------------------------------------- */
+    .pain {
+      background-color: rgba(15, 19, 31, 0.4);
+      border-top: 1px solid var(--border-thin);
+      border-bottom: 1px solid var(--border-thin);
+    }
+
+    .pain-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2rem;
+    }
+
+    .pain-card {
+      background: var(--gradient-card);
+      border: 1px solid var(--border-thin);
+      border-radius: 20px;
+      padding: 2.5rem 2rem;
+      transition: all var(--transition-normal);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .pain-card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; width: 4px; height: 100%;
+      background: var(--color-danger);
+      opacity: 0.7;
+    }
+
+    .pain-card:hover {
+      transform: translateY(-5px);
+      border-color: rgba(239, 68, 68, 0.3);
+      box-shadow: 0 10px 30px rgba(239, 68, 68, 0.05);
+    }
+
+    .pain-icon-wrapper {
+      width: 3.5rem;
+      height: 3.5rem;
+      border-radius: 12px;
+      background: rgba(239, 68, 68, 0.1);
+      border: 1px solid rgba(239, 68, 68, 0.2);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 1.5rem;
+      color: var(--color-danger);
+    }
+
+    .pain-title {
+      font-size: 1.25rem;
+      font-weight: 700;
+      margin-bottom: 1rem;
+      color: var(--text-primary);
+    }
+
+    .pain-desc {
+      font-size: 0.95rem;
+      color: var(--text-secondary);
+      line-height: 1.5;
+    }
+
+    /* -------------------------------------------------------------
+       6. APPROACH & SERVICES (СУТЬ ПОДХОДА И УСЛУГИ)
+       ------------------------------------------------------------- */
+    .services-grid {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 4rem;
+      align-items: flex-start;
+    }
+
+    .approach-intro {
+      position: sticky;
+      top: 7rem;
+    }
+
+    .approach-tagline {
+      font-family: var(--font-display);
+      font-size: 1.5rem;
+      font-weight: 600;
+      color: var(--text-primary);
+      margin-bottom: 1.5rem;
+      line-height: 1.35;
+    }
+
+    .approach-tagline span {
+      background: var(--gradient-accent);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .approach-desc {
+      font-size: 1.1rem;
+      color: var(--text-muted);
+      margin-bottom: 2rem;
+    }
+
+    .service-cards {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+
+    .service-card {
+      background: var(--gradient-card);
+      border: 1px solid var(--border-thin);
+      border-radius: 16px;
+      padding: 2rem;
+      transition: all var(--transition-normal);
+      display: flex;
+      align-items: flex-start;
+      gap: 1.5rem;
+    }
+
+    .service-card:hover {
+      border-color: var(--border-hover);
+      transform: translateX(5px);
+      background: rgba(23, 29, 47, 0.9);
+      box-shadow: var(--shadow-glow);
+    }
+
+    .service-icon-wrapper {
+      width: 3rem;
+      height: 3rem;
+      border-radius: 10px;
+      background: rgba(99, 102, 241, 0.1);
+      border: 1px solid rgba(99, 102, 241, 0.2);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      color: var(--accent-primary);
+    }
+
+    .service-card:hover .service-icon-wrapper {
+      background: rgba(99, 102, 241, 0.2);
+      color: var(--accent-cyan);
+    }
+
+    .service-content h3 {
+      font-size: 1.25rem;
+      margin-bottom: 0.5rem;
+      color: var(--text-primary);
+    }
+
+    .service-content p {
+      font-size: 0.95rem;
+      color: var(--text-muted);
+    }
+
+    @media (max-width: 1024px) {
+      .services-grid {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+      }
+      .approach-intro {
+        position: static;
+      }
+    }
+
+    /* -------------------------------------------------------------
+       7. TRUST BLOCK (БЛОК ДОВЕРИЯ)
+       ------------------------------------------------------------- */
+    .trust {
+      background-color: rgba(15, 19, 31, 0.4);
+      border-top: 1px solid var(--border-thin);
+      border-bottom: 1px solid var(--border-thin);
+    }
+
+    .trust-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+    }
+
+    .trust-card {
+      background: rgba(8, 10, 16, 0.5);
+      border: 1px solid var(--border-thin);
+      border-radius: 16px;
+      padding: 2.25rem 1.75rem;
+      transition: all var(--transition-normal);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .trust-card:hover {
+      border-color: rgba(212, 175, 55, 0.3);
+      background: var(--gradient-card);
+      transform: translateY(-3px);
+    }
+
+    .trust-icon-wrapper {
+      width: 3rem;
+      height: 3rem;
+      border-radius: 10px;
+      background: rgba(212, 175, 55, 0.08);
+      border: 1px solid rgba(212, 175, 55, 0.2);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 1.5rem;
+      color: var(--accent-gold);
+    }
+
+    .trust-card:hover .trust-icon-wrapper {
+      background: rgba(212, 175, 55, 0.15);
+    }
+
+    .trust-title {
+      font-size: 1.15rem;
+      margin-bottom: 0.75rem;
+      color: var(--text-primary);
+    }
+
+    .trust-desc {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+
+    /* -------------------------------------------------------------
+       8. STEP-BY-STEP PROCESS (СХЕМА РАБОТЫ)
+       ------------------------------------------------------------- */
+    .steps-container {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2rem;
+      position: relative;
+    }
+
+    /* Connector line for large screens */
+    .steps-container::before {
+      content: '';
+      position: absolute;
+      top: 3.5rem;
+      left: 10%;
+      right: 10%;
+      height: 2px;
+      background: linear-gradient(90deg, var(--accent-primary) 0%, var(--accent-cyan) 50%, var(--accent-gold) 100%);
+      opacity: 0.15;
+      z-index: 1;
+    }
+
+    .step-item {
+      position: relative;
+      z-index: 2;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .step-number {
+      width: 4rem;
+      height: 4rem;
+      border-radius: 50%;
+      background: var(--bg-secondary);
+      border: 2px solid var(--border-thin);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-display);
+      font-size: 1.5rem;
+      font-weight: 800;
+      color: var(--text-primary);
+      margin-bottom: 1.5rem;
+      box-shadow: 0 0 15px rgba(0, 0, 0, 0.4);
+      transition: all var(--transition-normal);
+    }
+
+    .step-item:nth-child(1) .step-number { border-color: var(--accent-primary); color: var(--accent-primary); }
+    .step-item:nth-child(2) .step-number { border-color: var(--accent-cyan); color: var(--accent-cyan); }
+    .step-item:nth-child(3) .step-number { border-color: var(--accent-gold); color: var(--accent-gold); }
+
+    .step-item:hover .step-number {
+      transform: scale(1.1);
+      box-shadow: 0 0 25px var(--border-hover);
+    }
+
+    .step-title {
+      font-size: 1.25rem;
+      margin-bottom: 0.75rem;
+      color: var(--text-primary);
+    }
+
+    .step-desc {
+      font-size: 0.95rem;
+      color: var(--text-muted);
+      max-width: 280px;
+    }
+
+    @media (max-width: 768px) {
+      .steps-container {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+      }
+      .steps-container::before {
+        display: none;
+      }
+      .step-item {
+        text-align: left;
+        flex-direction: row;
+        align-items: flex-start;
+        gap: 1.5rem;
+      }
+      .step-number {
+        margin-bottom: 0;
+        flex-shrink: 0;
+      }
+      .step-desc {
+        max-width: 100%;
+      }
+    }
+
+    /* -------------------------------------------------------------
+       9. INTERACTIVE ASSESSMENT WIDGET (ЭКСПРЕСС-ОЦЕНКА РИСКОВ)
+       ------------------------------------------------------------- */
+    .assessment-section {
+      background: radial-gradient(circle at center, rgba(99, 102, 241, 0.08) 0%, transparent 70%);
+    }
+
+    .assessment-card {
+      background: var(--glass-bg);
+      border: 1px solid var(--glass-border);
+      border-radius: 24px;
+      padding: 3.5rem;
+      backdrop-filter: blur(20px);
+      max-width: 800px;
+      margin: 0 auto;
+      box-shadow: var(--shadow-glow);
+    }
+
+    .widget-progress {
+      height: 4px;
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 99px;
+      margin-bottom: 2.5rem;
+      overflow: hidden;
+    }
+
+    .widget-progress-bar {
+      height: 100%;
+      width: 33%;
+      background: var(--gradient-accent);
+      border-radius: 99px;
+      transition: width var(--transition-normal);
+    }
+
+    .widget-step {
+      display: none;
+    }
+
+    .widget-step.active {
+      display: block;
+      animation: fadeIn 0.4s ease-out;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .widget-question {
+      font-size: 1.5rem;
+      font-weight: 700;
+      margin-bottom: 1.5rem;
+      color: var(--text-primary);
+    }
+
+    .widget-options {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .widget-option {
+      background: rgba(255, 255, 255, 0.02);
+      border: 1px solid var(--border-thin);
+      padding: 1.25rem 1.5rem;
+      border-radius: 12px;
+      cursor: pointer;
+      transition: all var(--transition-fast);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      text-align: left;
+    }
+
+    .widget-option:hover {
+      background: rgba(99, 102, 241, 0.05);
+      border-color: rgba(99, 102, 241, 0.3);
+      transform: translateX(4px);
+    }
+
+    .widget-option.selected {
+      background: rgba(99, 102, 241, 0.15);
+      border-color: var(--accent-primary);
+    }
+
+    .widget-radio-circle {
+      width: 1.25rem;
+      height: 1.25rem;
+      border-radius: 50%;
+      border: 2px solid var(--border-thin);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .widget-option.selected .widget-radio-circle {
+      border-color: var(--accent-cyan);
+      background: var(--accent-cyan);
+    }
+
+    .widget-option.selected .widget-radio-circle::after {
+      content: '';
+      width: 0.5rem;
+      height: 0.5rem;
+      background: #000;
+      border-radius: 50%;
+    }
+
+    /* Result Stage styling */
+    .widget-result {
+      text-align: center;
+    }
+
+    .result-badge {
+      display: inline-block;
+      padding: 0.5rem 1rem;
+      border-radius: 999px;
+      font-weight: 700;
+      text-transform: uppercase;
+      font-size: 0.85rem;
+      letter-spacing: 0.05rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .badge-critical {
+      background: rgba(239, 68, 68, 0.15);
+      border: 1px solid rgba(239, 68, 68, 0.3);
+      color: var(--color-danger);
+    }
+
+    .badge-medium {
+      background: rgba(245, 158, 11, 0.15);
+      border: 1px solid rgba(245, 158, 11, 0.3);
+      color: var(--color-warning);
+    }
+
+    .badge-low {
+      background: rgba(16, 185, 129, 0.15);
+      border: 1px solid rgba(16, 185, 129, 0.3);
+      color: var(--color-success);
+    }
+
+    .result-title {
+      font-size: 1.75rem;
+      margin-bottom: 1rem;
+    }
+
+    .result-desc {
+      color: var(--text-secondary);
+      margin-bottom: 2rem;
+      font-size: 1.05rem;
+    }
+
+    .result-cta {
+      display: flex;
+      gap: 1rem;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    @media (max-width: 768px) {
+      .assessment-card {
+        padding: 2rem 1.5rem;
+      }
+      .widget-question {
+        font-size: 1.25rem;
+      }
+      .result-cta {
+        flex-direction: column;
+      }
+    }
+
+    /* -------------------------------------------------------------
+       10. FINAL CTA SECTION (ПРИЗЫВ К ДЕЙСТВИЮ)
+       ------------------------------------------------------------- */
+    .cta-section {
+      padding: 8rem 0;
+      overflow: hidden;
+    }
+
+    .cta-card {
+      background: linear-gradient(135deg, rgba(15, 19, 31, 0.9) 0%, rgba(8, 10, 16, 0.95) 100%);
+      border: 1px solid var(--border-thin);
+      border-radius: 32px;
+      padding: 4.5rem;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+    }
+
+    /* Radial glow background on final CTA */
+    .cta-card::after {
+      content: '';
+      position: absolute;
+      top: -50%; left: -50%; width: 200%; height: 200%;
+      background: radial-gradient(circle, rgba(99, 102, 241, 0.05) 0%, transparent 60%);
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    .cta-title {
+      font-size: 3rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 1.5rem;
+      background: linear-gradient(135deg, #FFF 0%, #C7D2FE 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      position: relative;
+      z-index: 2;
+    }
+
+    .cta-description {
+      font-size: 1.25rem;
+      color: var(--text-secondary);
+      max-width: 700px;
+      margin: 0 auto 3rem;
+      position: relative;
+      z-index: 2;
+    }
+
+    .cta-grid {
+      display: flex;
+      justify-content: center;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+      position: relative;
+      z-index: 2;
+    }
+
+    .cta-tel-link {
+      font-family: var(--font-display);
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--accent-gold);
+      display: block;
+      margin-top: 2rem;
+      position: relative;
+      z-index: 2;
+    }
+
+    .cta-tel-link:hover {
+      color: #FFF;
+    }
+
+    @media (max-width: 768px) {
+      .cta-card {
+        padding: 3rem 1.5rem;
+        border-radius: 20px;
+      }
+      .cta-title {
+        font-size: 2rem;
+      }
+      .cta-description {
+        font-size: 1.05rem;
+        margin-bottom: 2rem;
+      }
+      .cta-grid {
+        flex-direction: column;
+      }
+    }
+
+    /* -------------------------------------------------------------
+       11. FOOTER (ПОДВАЛ)
+       ------------------------------------------------------------- */
+    .footer {
+      border-top: 1px solid var(--border-thin);
+      padding: 4rem 0 2rem;
+      background-color: #05070A;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr 1fr;
+      gap: 3rem;
+      margin-bottom: 3rem;
+    }
+
+    .footer-col h4 {
+      font-size: 1.1rem;
+      margin-bottom: 1.25rem;
+      color: var(--text-primary);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .footer-col p {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      margin-bottom: 1rem;
+      max-width: 320px;
+    }
+
+    .footer-links {
+      list-style: none;
+    }
+
+    .footer-links li {
+      margin-bottom: 0.75rem;
+    }
+
+    .footer-links a {
+      font-size: 0.95rem;
+      color: var(--text-muted);
+    }
+
+    .footer-links a:hover {
+      color: var(--accent-cyan);
+      padding-left: 4px;
+    }
+
+    .footer-disclaimer {
+      font-size: 0.8rem;
+      color: var(--text-dimmed);
+      border-top: 1px solid rgba(255, 255, 255, 0.05);
+      padding-top: 2rem;
+      text-align: center;
+      line-height: 1.5;
+    }
+
+    @media (max-width: 768px) {
+      .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+      }
+      .footer-disclaimer {
+        text-align: left;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Background decorative glows -->
+  <div class="glow-orb orb-1" aria-hidden="true"></div>
+  <div class="glow-orb orb-2" aria-hidden="true"></div>
+  <div class="glow-orb orb-3" aria-hidden="true"></div>
+
+  <!-- -------------------------------------------------------------
+       NAVIGATION BAR
+       ------------------------------------------------------------- -->
+  <header class="header" id="header">
+    <div class="container nav-container">
+      <a href="#" class="logo" aria-label="Кухарчук Руслан Игоревич | Антигравити">
+        <img src="photo_2026-04-17_11-27-07.jpg" alt="Кухарчук Р. И." class="logo-photo">
+        <div class="logo-text">
+          <span class="logo-initials">Кухарчук Р. И.</span>
+          <span class="logo-brand">АНТИГРАВИТИ</span>
+        </div>
+      </a>
+      
+      <div class="nav-actions">
+        <a href="tel:+37360012719" class="nav-phone" aria-label="Позвонить адвокату">
+          <!-- Phone SVG icon -->
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect><line x1="12" y1="18" x2="12.01" y2="18"></line></svg>
+          +373 600 12719
+        </a>
+        <a href="https://t.me/ruslan_xxll" target="_blank" rel="noopener noreferrer" class="btn btn-secondary nav-btn">
+          <!-- Telegram SVG icon -->
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21.198 2.433a2.242 2.242 0 0 0-1.022.215l-16.5 7.5a2.25 2.25 0 0 0 .125 4.125l4.5 1.5 1.5 4.5a2.25 2.25 0 0 0 4.125.125l7.5-16.5a2.242 2.242 0 0 0-.228-2.465z"></path><path d="m10.125 13.875 4.5-4.5"></path></svg>
+          Чат в Telegram
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- -------------------------------------------------------------
+       HERO SECTION (ГЛАВНЫЙ ЭКРАН)
+       ------------------------------------------------------------- -->
+  <section class="hero" id="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="hero-tagline">
+          <img src="photo_2026-04-17_11-27-07.jpg" alt="Кухарчук Руслан Игоревич" class="hero-tagline-photo">
+          Юрист Кухарчук Руслан Игоревич
+        </div>
+        
+        <h1 class="hero-title">АНТИГРАВИТИ</h1>
+        <div class="hero-subtitle">Преодоление правового давления</div>
+        
+        <p class="hero-desc">
+          Профессиональная юридическая защита для бизнеса и частных лиц в экстремальных ситуациях. Блокируем внешние атаки, выводим из-под административного давления и возвращаем устойчивость вашему делу.
+        </p>
+        
+        <div class="hero-cta-group">
+          <a href="#assessment" class="btn btn-primary">
+            <span>Пройти экспресс-анализ</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+          </a>
+          <a href="https://t.me/ruslan_xxll" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.198 2.433a2.242 2.242 0 0 0-1.022.215l-16.5 7.5a2.25 2.25 0 0 0 .125 4.125l4.5 1.5 1.5 4.5a2.25 2.25 0 0 0 4.125.125l7.5-16.5a2.242 2.242 0 0 0-.228-2.465z"></path><path d="m10.125 13.875 4.5-4.5"></path></svg>
+            <span>Написать в Telegram</span>
+          </a>
+        </div>
+        
+        <div class="hero-stats">
+          <div class="stat-item">
+            <span class="stat-number">12+</span>
+            <span class="stat-label">Лет практики</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">94%</span>
+            <span class="stat-label">Успешных кейсов</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">24/7</span>
+            <span class="stat-label">Экстренная защита</span>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Visual antigravity representation -->
+      <div class="hero-visual" aria-hidden="true">
+        <div class="antigravity-globe-wrapper">
+          <div class="globe-grid"></div>
+          <div class="globe-core"></div>
+          <div class="floating-card-1">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--accent-cyan)" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+            Защита активов
+          </div>
+          <div class="floating-card-2">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--accent-gold)" stroke-width="2.5"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"></polyline><polyline points="16 7 22 7 22 13"></polyline></svg>
+            Блокирование рисков
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- -------------------------------------------------------------
+       PAIN POINTS (ТРИГГЕРЫ БОЛИ — «ЗЕМНОЕ ПРИТЯЖЕНИЕ ПРОБЛЕМ»)
+       ------------------------------------------------------------- -->
+  <section class="pain" id="pain">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Кризисный контекст</span>
+        <h2 class="section-title">Земное притяжение проблем</h2>
+        <p class="section-desc">В правовом поле гравитация беспощадна. Бездействие или одна ошибка ускоряют падение. Мы вмешиваемся, когда ситуация выходит из-под контроля.</p>
+      </div>
+      
+      <div class="pain-grid">
+        <!-- Card 1 -->
+        <div class="pain-card">
+          <div class="pain-icon-wrapper">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+          </div>
+          <h3 class="pain-title">Давление и проверки</h3>
+          <p class="pain-desc">Внезапные визиты контролирующих органов, запросы документов, вызовы на допросы и блокировки банковских счетов, парализующие оперативную работу бизнеса.</p>
+        </div>
+        
+        <!-- Card 2 -->
+        <div class="pain-card">
+          <div class="pain-icon-wrapper">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+          </div>
+          <h3 class="pain-title">Угроза потере активов</h3>
+          <p class="pain-desc">Попытки недружественного поглощения, рейдерского захвата, субсидиарной ответственности собственников или принудительного банкротства вашего предприятия.</p>
+        </div>
+        
+        <!-- Card 3 -->
+        <div class="pain-card">
+          <div class="pain-icon-wrapper">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>
+          </div>
+          <h3 class="pain-title">Уголовно-правовые риски</h3>
+          <p class="pain-desc">Следственные действия, обвинения в должностных или экономических преступлениях. Необходимость срочного вхождения адвоката в процесс защиты прав.</p>
+        </div>
+        
+        <!-- Card 4 -->
+        <div class="pain-card">
+          <div class="pain-icon-wrapper">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path><polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline><line x1="12" y1="22.08" x2="12" y2="12"></line></svg>
+          </div>
+          <h3 class="pain-title">Тупиковые конфликты</h3>
+          <p class="pain-desc">Затяжные споры с партнерами, недобросовестными подрядчиками или государственными структурами, где стандартные юридические методы не приносят результата.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- -------------------------------------------------------------
+       APPROACH & SERVICES (СУТЬ ПОДХОДА И УСЛУГИ)
+       ------------------------------------------------------------- -->
+  <section class="services" id="services">
+    <div class="container services-grid">
+      
+      <!-- Left column: Sticky intro -->
+      <div class="approach-intro">
+        <span class="section-tag">Направление работы</span>
+        <h2 class="section-title">Физика противодействия</h2>
+        <p class="approach-tagline">«Антигравити» — это персональное <span>силовое поле</span> вашей правовой безопасности.</p>
+        <p class="approach-desc">
+          Я не предлагаю шаблонные консультации и не перекладываю задачи на ассистентов. Каждый кейс — это моя персональная ответственность и индивидуальная стратегия защиты.
+        </p>
+        <a href="tel:+37360012719" class="btn btn-secondary">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect><line x1="12" y1="18" x2="12.01" y2="18"></line></svg>
+          Срочная связь по телефону
+        </a>
+      </div>
+      
+      <!-- Right column: Cards -->
+      <div class="service-cards">
+        <!-- Service 1 -->
+        <div class="service-card">
+          <div class="service-icon-wrapper">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+          </div>
+          <div class="service-content">
+            <h3>Экстренное реагирование и обыски</h3>
+            <p>Моментальный выезд на место проведения процессуальных действий. Блокирование давления, фиксация нарушений, защита руководителей и ключевых сотрудников на месте событий.</p>
+          </div>
+        </div>
+        
+        <!-- Service 2 -->
+        <div class="service-card">
+          <div class="service-icon-wrapper">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+          </div>
+          <div class="service-content">
+            <h3>Защита активов и бизнеса</h3>
+            <p>Создание юридических барьеров для предотвращения рейдерства, вывод имущества из-под рисков недружественных исков и выстраивание безопасной правовой структуры холдингов.</p>
+          </div>
+        </div>
+        
+        <!-- Service 3 -->
+        <div class="service-card">
+          <div class="service-icon-wrapper">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+          </div>
+          <div class="service-content">
+            <h3>Экономическое и антикризисное право</h3>
+            <p>Урегулирование сложных арбитражных споров с государством или крупными оппонентами, оспаривание незаконных решений, защита интересов при преднамеренном банкротстве.</p>
+          </div>
+        </div>
+        
+        <!-- Service 4 -->
+        <div class="service-card">
+          <div class="service-icon-wrapper">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><path d="m9 12 2 2 4-4"></path></svg>
+          </div>
+          <div class="service-content">
+            <h3>Уголовно-правовая защита (White-Collar)</h3>
+            <p>Защита интересов руководителей и собственников на всех этапах уголовного производства по экономическим и должностным статьям.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- -------------------------------------------------------------
+       TRUST BLOCK (БЛОК ДОВЕРИЯ)
+       ------------------------------------------------------------- -->
+  <section class="trust" id="trust">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Принципы адвоката</span>
+        <h2 class="section-title">Опора, которой доверяют</h2>
+        <p class="section-desc">В основе нашего партнерства лежат базовые физические законы безопасности: устойчивость, точность расчетов и отсутствие иллюзий.</p>
+      </div>
+      
+      <div class="trust-grid">
+        <!-- Card 1 -->
+        <div class="trust-card">
+          <div class="trust-icon-wrapper">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+          </div>
+          <h3 class="trust-title">Железная конфиденциальность</h3>
+          <p class="trust-desc">Никаких имен клиентов в публичном поле и кейсов для портфолио в открытом доступе. Ваша ситуация и подробности нашего сотрудничества защищены адвокатской тайной.</p>
+        </div>
+        
+        <!-- Card 2 -->
+        <div class="trust-card">
+          <div class="trust-icon-wrapper">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"></path><path d="m9 12 2 2 4-4"></path></svg>
+          </div>
+          <h3 class="trust-title">Честная оценка перспектив</h3>
+          <p class="trust-desc">Я не даю пустых обещаний ради заключения договора. Если ситуация безнадежна или несет критические риски, я скажу об этом прямо и предложу план минимизации ущерба.</p>
+        </div>
+        
+        <!-- Card 3 -->
+        <div class="trust-card">
+          <div class="trust-icon-wrapper">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+          </div>
+          <h3 class="trust-title">Без посредников</h3>
+          <p class="trust-desc">Всю стратегию и ключевые переговоры я веду самостоятельно. Вы работаете напрямую с адвокатом, а не с наемными юристами или стажерами.</p>
+        </div>
+        
+        <!-- Card 4 -->
+        <div class="trust-card">
+          <div class="trust-icon-wrapper">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2 12 22"></polygon></svg>
+          </div>
+          <h3 class="trust-title">Нестандартные стратегии</h3>
+          <p class="trust-desc">Кризисы не решаются классическими процессуальными методами. Я разрабатываю ходы, которые создают правовую асимметрию и заставляют оппонентов ошибаться.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- -------------------------------------------------------------
+       STEP-BY-STEP PROCESS (СХЕМА РАБОТЫ)
+       ------------------------------------------------------------- -->
+  <section class="steps" id="steps">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Прозрачный процесс</span>
+        <h2 class="section-title">Схема взаимодействия</h2>
+        <p class="section-desc">Три последовательных шага, отделяющих вас от контроля над ситуацией.</p>
+      </div>
+      
+      <div class="steps-container">
+        <!-- Step 1 -->
+        <div class="step-item">
+          <div class="step-number">1</div>
+          <h3 class="step-title">Связь</h3>
+          <p class="step-desc">Звоните по телефону или пишите в Telegram. Кратко обозначаете суть кризиса без раскрытия лишних конфиденциальных данных.</p>
+        </div>
+        
+        <!-- Step 2 -->
+        <div class="step-item">
+          <div class="step-number">2</div>
+          <h3 class="step-title">Анализ</h3>
+          <p class="step-desc">Проводим очную или удаленную закрытую встречу. Изучаем имеющиеся документы, оцениваем риски и формируем рабочую стратегию.</p>
+        </div>
+        
+        <!-- Step 3 -->
+        <div class="step-item">
+          <div class="step-number">3</div>
+          <h3 class="step-title">Противодействие</h3>
+          <p class="step-desc">Внедряем разработанный план защиты, пресекаем внешнее давление и доводим ситуацию до прогнозируемого результата.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- -------------------------------------------------------------
+       INTERACTIVE ASSESSMENT WIDGET (ЭКСПРЕСС-ОЦЕНКА РИСКОВ)
+       ------------------------------------------------------------- -->
+  <section class="assessment-section" id="assessment">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Интерактивный ассистент</span>
+        <h2 class="section-title">Экспресс-анализ ситуации</h2>
+        <p class="section-desc">Определите примерный уровень угрозы для вашего дела и получите алгоритм первоочередных действий.</p>
+      </div>
+      
+      <div class="assessment-card">
+        <div class="widget-progress">
+          <div class="widget-progress-bar" id="progressBar"></div>
+        </div>
+        
+        <!-- Question 1 -->
+        <div class="widget-step active" data-step="1">
+          <div class="widget-question">1. Какой текущий статус ситуации?</div>
+          <div class="widget-options">
+            <button class="widget-option" onclick="selectOption(1, 1, 'Все стабильно, ищу превентивную защиту рисков')">
+              <span>Все стабильно, ищу превентивную защиту рисков</span>
+              <span class="widget-radio-circle"></span>
+            </button>
+            <button class="widget-option" onclick="selectOption(1, 2, 'Поступили тревожные сигналы (запросы, неофициальный интерес)')">
+              <span>Поступили тревожные сигналы (запросы, интерес ведомств)</span>
+              <span class="widget-radio-circle"></span>
+            </button>
+            <button class="widget-option" onclick="selectOption(1, 3, 'Критическая стадия (активные проверки, обыски, блокировки)')">
+              <span>Критическая стадия (активные проверки, обыски, блокировки)</span>
+              <span class="widget-radio-circle"></span>
+            </button>
+          </div>
+        </div>
+        
+        <!-- Question 2 -->
+        <div class="widget-step" data-step="2">
+          <div class="widget-question">2. Что является основным объектом угрозы?</div>
+          <div class="widget-options">
+            <button class="widget-option" onclick="selectOption(2, 1, 'Бизнес и его операционная деятельность')">
+              <span>Бизнес и его операционная деятельность</span>
+              <span class="widget-radio-circle"></span>
+            </button>
+            <button class="widget-option" onclick="selectOption(2, 2, 'Личные активы (недвижимость, счета, доли)')">
+              <span>Личные активы (недвижимость, счета, доли)</span>
+              <span class="widget-radio-circle"></span>
+            </button>
+            <button class="widget-option" onclick="selectOption(2, 3, 'Личная свобода, статус и деловая репутация')">
+              <span>Личная свобода, статус и деловая репутация</span>
+              <span class="widget-radio-circle"></span>
+            </button>
+          </div>
+        </div>
+        
+        <!-- Question 3 -->
+        <div class="widget-step" data-step="3">
+          <div class="widget-question">3. Насколько срочно требуется юридическое вмешательство?</div>
+          <div class="widget-options">
+            <button class="widget-option" onclick="selectOption(3, 1, 'Нужно прямо сейчас (кризис в развитии)')">
+              <span>Нужно прямо сейчас (кризис в развитии)</span>
+              <span class="widget-radio-circle"></span>
+            </button>
+            <button class="widget-option" onclick="selectOption(3, 2, 'В ближайшие 2-3 дня')">
+              <span>В ближайшие 2-3 дня</span>
+              <span class="widget-radio-circle"></span>
+            </button>
+            <button class="widget-option" onclick="selectOption(3, 3, 'Планирую на перспективу')">
+              <span>Планирую на перспективу</span>
+              <span class="widget-radio-circle"></span>
+            </button>
+          </div>
+        </div>
+        
+        <!-- Result Page -->
+        <div class="widget-step" data-step="4">
+          <div class="widget-result">
+            <div id="resultBadge" class="result-badge">Оценка: Высокий риск</div>
+            <h3 class="result-title" id="resultTitle">Требуется немедленное развертывание протоколов защиты</h3>
+            <p class="result-desc" id="resultDesc">
+              Судя по вашим ответам, ситуация находится в острой фазе давления. Дальнейшее промедление или самостоятельные попытки диалога с оппонентами могут усугубить риски.
+            </p>
+            <div class="result-cta">
+              <a href="https://t.me/ruslan_xxll" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.198 2.433a2.242 2.242 0 0 0-1.022.215l-16.5 7.5a2.25 2.25 0 0 0 .125 4.125l4.5 1.5 1.5 4.5a2.25 2.25 0 0 0 4.125.125l7.5-16.5a2.242 2.242 0 0 0-.228-2.465z"></path><path d="m10.125 13.875 4.5-4.5"></path></svg>
+                Отправить результаты в Telegram
+              </a>
+              <a href="tel:+37360012719" class="btn btn-secondary">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect><line x1="12" y1="18" x2="12.01" y2="18"></line></svg>
+                Связаться по телефону
+              </a>
+            </div>
+            <button class="btn btn-secondary" style="margin-top: 1.5rem; padding: 0.5rem 1.25rem; font-size: 0.85rem;" onclick="resetWidget()">
+              Пройти заново
+            </button>
+          </div>
+        </div>
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- -------------------------------------------------------------
+       FINAL CTA SECTION (ФИНАЛЬНЫЙ ПРИЗЫВ)
+       ------------------------------------------------------------- -->
+  <section class="cta-section" id="cta">
+    <div class="container">
+      <div class="cta-card">
+        <h2 class="cta-title">Начать преодоление давления</h2>
+        <p class="cta-description">
+          Не ждите критической перегрузки системы. Своевременный профессиональный барьер способен изменить вектор развития любого правового спора. Свяжитесь со мной прямо сейчас.
+        </p>
+        
+        <div class="cta-grid">
+          <a href="https://t.me/ruslan_xxll" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-gold" style="font-size: 1.15rem; padding: 1.25rem 3rem;">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21.198 2.433a2.242 2.242 0 0 0-1.022.215l-16.5 7.5a2.25 2.25 0 0 0 .125 4.125l4.5 1.5 1.5 4.5a2.25 2.25 0 0 0 4.125.125l7.5-16.5a2.242 2.242 0 0 0-.228-2.465z"></path><path d="m10.125 13.875 4.5-4.5"></path></svg>
+            Записаться на разбор ситуации
+          </a>
+          
+          <a href="tel:+37360012719" class="btn btn-secondary" style="font-size: 1.15rem; padding: 1.25rem 3rem;">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect><line x1="12" y1="18" x2="12.01" y2="18"></line></svg>
+            +373 600 12719
+          </a>
+        </div>
+        
+        <a href="tel:+37360012719" class="cta-tel-link">Срочные вызовы круглосуточно</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- -------------------------------------------------------------
+       FOOTER (ПОДВАЛ)
+       ------------------------------------------------------------- -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h4>Кухарчук Р.И.</h4>
+          <p>
+            Юридическая защита бизнеса, защита активов, блокирование административного и процессуального давления.
+          </p>
+          <p style="margin-top: 1rem;">
+            Адвокатская тайна гарантирована законом.
+          </p>
+        </div>
+        
+        <div class="footer-col">
+          <h4>Навигация</h4>
+          <ul class="footer-links">
+            <li><a href="#hero">Главная</a></li>
+            <li><a href="#pain">Проблемы</a></li>
+            <li><a href="#services">Услуги</a></li>
+            <li><a href="#trust">Принципы</a></li>
+            <li><a href="#assessment">Экспресс-анализ</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-col">
+          <h4>Контакты</h4>
+          <ul class="footer-links">
+            <li>
+              <a href="tel:+37360012719" style="display: flex; align-items: center; gap: 0.5rem;">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect><line x1="12" y1="18" x2="12.01" y2="18"></line></svg>
+                +373 600 12719
+              </a>
+            </li>
+            <li>
+              <a href="https://t.me/ruslan_xxll" target="_blank" rel="noopener noreferrer" style="display: flex; align-items: center; gap: 0.5rem;">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21.198 2.433a2.242 2.242 0 0 0-1.022.215l-16.5 7.5a2.25 2.25 0 0 0 .125 4.125l4.5 1.5 1.5 4.5a2.25 2.25 0 0 0 4.125.125l7.5-16.5a2.242 2.242 0 0 0-.228-2.465z"></path><path d="m10.125 13.875 4.5-4.5"></path></svg>
+                Telegram: @ruslan_xxll
+              </a>
+            </li>
+            <li style="color: var(--text-dimmed); font-size: 0.9rem; margin-top: 1rem;">
+              г. Кишинев, Республика Молдова
+            </li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer-disclaimer">
+        <p>© 2026 Кухарчук Руслан Игоревич. Все права защищены. Юридическая защита «Антигравити».</p>
+        <p style="margin-top: 0.5rem; color: var(--text-dimmed);">Информация на сайте носит ознакомительный характер и не является публичной офертой. Конкретная стратегия формируется исключительно в процессе индивидуальной юридической консультации.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- -------------------------------------------------------------
+       WIDGET AND HEADER INTERACTIONS SCRIPT
+       ------------------------------------------------------------- -->
+  <script>
+    // Header background change on scroll
+    window.addEventListener('scroll', function() {
+      const header = document.getElementById('header');
+      if (window.scrollY > 50) {
+        header.classList.add('header-scrolled');
+      } else {
+        header.classList.remove('header-scrolled');
+      }
+    });
+
+    // Interactive Widget Answers State
+    const answers = {
+      1: null,
+      2: null,
+      3: null
+    };
+
+    function selectOption(step, optionId, valueText) {
+      // Record answer
+      answers[step] = optionId;
+      
+      // Update radio styling visually
+      const stepContainer = document.querySelector(`.widget-step[data-step="${step}"]`);
+      const options = stepContainer.querySelectorAll('.widget-option');
+      options.forEach((opt, idx) => {
+        if (idx === (optionId - 1)) {
+          opt.classList.add('selected');
+        } else {
+          opt.classList.remove('selected');
+        }
+      });
+
+      // Advance to next step after a tiny delay for click feedback
+      setTimeout(() => {
+        goToStep(step + 1);
+      }, 300);
+    }
+
+    function goToStep(nextStep) {
+      // Update progress bar
+      const progressBar = document.getElementById('progressBar');
+      const percentage = (nextStep / 4) * 100;
+      progressBar.style.width = percentage + '%';
+
+      // Hide all steps
+      const steps = document.querySelectorAll('.widget-step');
+      steps.forEach(step => step.classList.remove('active'));
+
+      // Show the targeted step
+      const targetStep = document.querySelector(`.widget-step[data-step="${nextStep}"]`);
+      if (targetStep) {
+        targetStep.classList.add('active');
+      }
+
+      // If showing result step, calculate results
+      if (nextStep === 4) {
+        calculateResult();
+      }
+    }
+
+    function calculateResult() {
+      const step1 = answers[1];
+      const step2 = answers[2];
+      const step3 = answers[3];
+      
+      const badge = document.getElementById('resultBadge');
+      const title = document.getElementById('resultTitle');
+      const desc = document.getElementById('resultDesc');
+
+      // Simple scoring model: step1=3 (Critical) OR step3=1 (Urgent right now) -> Critical level
+      if (step1 === 3 || step3 === 1) {
+        badge.className = "result-badge badge-critical";
+        badge.innerText = "Оценка: Критический риск";
+        title.innerText = "Требуется немедленное развертывание протоколов защиты";
+        desc.innerText = "Ситуация находится в острой фазе давления. Самостоятельные действия или промедление могут привести к непоправимым последствиям. Рекомендуется немедленная экстренная консультация.";
+      } else if (step1 === 2 || step3 === 2) {
+        badge.className = "result-badge badge-medium";
+        badge.innerText = "Оценка: Средняя угроза";
+        title.innerText = "Необходимы предупредительные юридические меры";
+        desc.innerText = "Присутствуют признаки скрытой угрозы или начала административного давления. Рекомендуется провести анализ документов и подготовить регламенты безопасности для персонала.";
+      } else {
+        badge.className = "result-badge badge-low";
+        badge.innerText = "Оценка: Контролируемый уровень";
+        title.innerText = "Рекомендуется плановый аудит уязвимостей";
+        desc.innerText = "Прямых угроз на данный момент не обнаружено, однако профилактические меры и выстраивание правового каркаса безопасности помогут защитить ваши активы в будущем.";
+      }
+    }
+
+    function resetWidget() {
+      // Clear answers
+      answers[1] = null;
+      answers[2] = null;
+      answers[3] = null;
+
+      // Reset selection styling
+      const options = document.querySelectorAll('.widget-option');
+      options.forEach(opt => opt.classList.remove('selected'));
+
+      // Return to step 1
+      goToStep(1);
+    }
+  </script>
+</body>
+</html>
