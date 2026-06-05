@@ -375,19 +375,37 @@
     }
 
     .logo-initials {
-      font-size: 1.15rem;
+      font-size: 1.05rem;
       font-weight: 700;
       color: var(--text-primary);
       letter-spacing: -0.01em;
+      text-transform: uppercase;
     }
 
     .logo-brand {
       font-size: 0.75rem;
       font-weight: 600;
+      letter-spacing: 0.08em;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      margin-top: 0.1rem;
+    }
+
+    .nav-right {
+      display: flex;
+      align-items: center;
+      gap: 2rem;
+    }
+
+    .nav-project-tag {
+      font-family: var(--font-display);
+      font-size: 0.85rem;
+      font-weight: 600;
       letter-spacing: 0.12em;
       color: var(--accent-cyan);
       text-transform: uppercase;
-      margin-top: 0.1rem;
+      border-left: 1px solid var(--border-thin);
+      padding-left: 1.5rem;
     }
 
     .nav-actions {
@@ -431,14 +449,28 @@
       align-items: center;
       padding-top: 7rem;
       padding-bottom: 4rem;
+      position: relative;
+      background-image: 
+        linear-gradient(to right, 
+          rgba(8, 10, 16, 1) 0%, 
+          rgba(8, 10, 16, 0.96) 25%, 
+          rgba(8, 10, 16, 0.8) 50%, 
+          rgba(8, 10, 16, 0.25) 75%, 
+          rgba(8, 10, 16, 0.05) 100%
+        ), 
+        url('photo_2026-04-17_11-27-07.jpg');
+      background-size: cover;
+      background-position: right center;
+      background-repeat: no-repeat;
       overflow: hidden;
     }
 
     .hero-grid {
       display: grid;
-      grid-template-columns: 1.1fr 0.9fr;
+      grid-template-columns: 1.2fr 0.8fr;
       gap: 4rem;
       align-items: center;
+      width: 100%;
     }
 
     .hero-content {
@@ -472,27 +504,48 @@
       font-size: 3.5rem;
       font-weight: 800;
       line-height: 1.15;
-      letter-spacing: -0.03em;
-      margin-bottom: 1.5rem;
-      background: linear-gradient(135deg, #FFFFFF 0%, #A5B4FC 100%);
+      letter-spacing: -0.02em;
+      margin-bottom: 1rem;
+      text-transform: uppercase;
+      background: linear-gradient(135deg, #FFFFFF 0%, #D8E2EF 100%);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
     }
 
     .hero-subtitle {
       font-family: var(--font-display);
-      font-size: 1.75rem;
+      font-size: 1.6rem;
       font-weight: 600;
-      color: var(--accent-cyan);
-      margin-bottom: 1.5rem;
+      color: var(--text-secondary);
+      margin-bottom: 1.25rem;
+      line-height: 1.3;
+      text-transform: uppercase;
       letter-spacing: -0.01em;
     }
 
+    .hero-accent-text {
+      font-family: var(--font-display);
+      font-size: 1.4rem;
+      font-weight: 800;
+      color: var(--accent-cyan);
+      margin-bottom: 2rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      display: inline-block;
+      background: linear-gradient(90deg, var(--accent-cyan) 0%, var(--accent-primary) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
     .hero-desc {
-      font-size: 1.2rem;
-      color: var(--text-secondary);
+      font-size: 1.15rem;
+      color: var(--text-muted);
       margin-bottom: 2.5rem;
       max-width: 600px;
+    }
+
+    .hero-spacer {
+      height: 100%;
     }
 
     .hero-cta-group {
@@ -533,113 +586,18 @@
       letter-spacing: 0.05em;
     }
 
-    /* Hero Visual Element (Antigravity Visualization) */
-    .hero-visual {
-      position: relative;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      height: 450px;
-    }
-
-    .antigravity-globe-wrapper {
-      position: relative;
-      width: 300px;
-      height: 300px;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-    }
-
-    .globe-grid {
-      position: absolute;
-      width: 100%;
-      height: 100%;
-      border-radius: 50%;
-      border: 1px dashed rgba(99, 102, 241, 0.2);
-      animation: rotateGlobe 40s linear infinite;
-    }
-
-    .globe-grid::before {
-      content: '';
-      position: absolute;
-      top: -1px; left: -1px; right: -1px; bottom: -1px;
-      border-radius: 50%;
-      border: 1px solid rgba(6, 182, 212, 0.1);
-      transform: rotateX(60deg);
-    }
-
-    .globe-grid::after {
-      content: '';
-      position: absolute;
-      top: -1px; left: -1px; right: -1px; bottom: -1px;
-      border-radius: 50%;
-      border: 1px solid rgba(212, 175, 55, 0.1);
-      transform: rotateY(60deg);
-    }
-
-    .globe-core {
-      width: 120px;
-      height: 120px;
-      background: radial-gradient(circle, rgba(99, 102, 241, 0.9) 0%, rgba(6, 182, 212, 0.6) 100%);
-      border-radius: 50%;
-      box-shadow: 0 0 50px rgba(99, 102, 241, 0.5), inset 0 0 20px rgba(255, 255, 255, 0.4);
-      animation: floatGlobe 6s ease-in-out infinite;
-      position: relative;
-      z-index: 2;
-    }
-
-    .floating-card-1, .floating-card-2 {
-      position: absolute;
-      background: rgba(23, 29, 47, 0.85);
-      border: 1px solid var(--border-thin);
-      padding: 0.85rem 1.25rem;
-      border-radius: 12px;
-      backdrop-filter: blur(8px);
-      box-shadow: var(--shadow-glow);
-      display: flex;
-      align-items: center;
-      gap: 0.75rem;
-      font-size: 0.9rem;
-      font-weight: 500;
-      color: var(--text-primary);
-      z-index: 3;
-      white-space: nowrap;
-    }
-
-    .floating-card-1 {
-      top: 15%;
-      left: -10%;
-      animation: floatWidget1 5s ease-in-out infinite;
-    }
-
-    .floating-card-2 {
-      bottom: 15%;
-      right: -10%;
-      animation: floatWidget2 7s ease-in-out infinite alternate;
-    }
-
-    @keyframes rotateGlobe {
-      0% { transform: rotate(0deg); }
-      100% { transform: rotate(360deg); }
-    }
-
-    @keyframes floatGlobe {
-      0%, 100% { transform: translateY(0); }
-      50% { transform: translateY(-15px); }
-    }
-
-    @keyframes floatWidget1 {
-      0%, 100% { transform: translateY(0) rotate(1deg); }
-      50% { transform: translateY(-12px) rotate(-1deg); }
-    }
-
-    @keyframes floatWidget2 {
-      0%, 100% { transform: translateY(0) rotate(-2deg); }
-      50% { transform: translateY(-18px) rotate(2deg); }
-    }
-
     @media (max-width: 1024px) {
+      .hero {
+        background-image: 
+          linear-gradient(to bottom, 
+            rgba(8, 10, 16, 0.9) 0%, 
+            rgba(8, 10, 16, 0.95) 50%, 
+            rgba(8, 10, 16, 1) 100%
+          ), 
+          url('photo_2026-04-17_11-27-07.jpg');
+        background-position: center center;
+      }
+
       .hero-grid {
         grid-template-columns: 1fr;
         gap: 3rem;
@@ -661,17 +619,17 @@
         justify-content: center;
         width: 100%;
       }
-      .hero-visual {
-        height: 350px;
-        order: -1;
+      .hero-spacer {
+        display: none;
       }
-      .antigravity-globe-wrapper {
-        width: 250px;
-        height: 250px;
+      .logo-initials {
+        font-size: 0.95rem;
       }
-      .globe-core {
-        width: 100px;
-        height: 100px;
+      .logo-brand {
+        font-size: 0.7rem;
+      }
+      .nav-project-tag {
+        display: none;
       }
     }
 
@@ -1359,22 +1317,25 @@
       <a href="#" class="logo" aria-label="Кухарчук Руслан Игоревич | Антигравити">
         <img src="photo_2026-04-17_11-27-07.jpg" alt="Кухарчук Р. И." class="logo-photo">
         <div class="logo-text">
-          <span class="logo-initials">Кухарчук Р. И.</span>
-          <span class="logo-brand">АНТИГРАВИТИ</span>
+          <span class="logo-initials">Кухарчук Руслан Игоревич</span>
+          <span class="logo-brand">Адвокат • Юрист</span>
         </div>
       </a>
       
-      <div class="nav-actions">
-        <a href="tel:+37360012719" class="nav-phone" aria-label="Позвонить адвокату">
-          <!-- Phone SVG icon -->
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect><line x1="12" y1="18" x2="12.01" y2="18"></line></svg>
-          +373 600 12719
-        </a>
-        <a href="https://t.me/ruslan_xxll" target="_blank" rel="noopener noreferrer" class="btn btn-secondary nav-btn">
-          <!-- Telegram SVG icon -->
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21.198 2.433a2.242 2.242 0 0 0-1.022.215l-16.5 7.5a2.25 2.25 0 0 0 .125 4.125l4.5 1.5 1.5 4.5a2.25 2.25 0 0 0 4.125.125l7.5-16.5a2.242 2.242 0 0 0-.228-2.465z"></path><path d="m10.125 13.875 4.5-4.5"></path></svg>
-          Чат в Telegram
-        </a>
+      <div class="nav-right">
+        <span class="nav-project-tag">Проект «Антигравити»</span>
+        <div class="nav-actions">
+          <a href="tel:+37360012719" class="nav-phone" aria-label="Позвонить адвокату">
+            <!-- Phone SVG icon -->
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect><line x1="12" y1="18" x2="12.01" y2="18"></line></svg>
+            +373 600 12719
+          </a>
+          <a href="https://t.me/ruslan_xxll" target="_blank" rel="noopener noreferrer" class="btn btn-secondary nav-btn">
+            <!-- Telegram SVG icon -->
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21.198 2.433a2.242 2.242 0 0 0-1.022.215l-16.5 7.5a2.25 2.25 0 0 0 .125 4.125l4.5 1.5 1.5 4.5a2.25 2.25 0 0 0 4.125.125l7.5-16.5a2.242 2.242 0 0 0-.228-2.465z"></path><path d="m10.125 13.875 4.5-4.5"></path></svg>
+            Чат в Telegram
+          </a>
+        </div>
       </div>
     </div>
   </header>
@@ -1390,11 +1351,12 @@
           Юрист Кухарчук Руслан Игоревич
         </div>
         
-        <h1 class="hero-title">АНТИГРАВИТИ</h1>
-        <div class="hero-subtitle">Преодоление правового давления</div>
+        <h1 class="hero-title">Преодоление правового давления</h1>
+        <div class="hero-subtitle">Вывод бизнеса и частных лиц из критических ситуаций</div>
+        <div class="hero-accent-text">Антикризисное право</div>
         
         <p class="hero-desc">
-          Профессиональная юридическая защита для бизнеса и частных лиц в экстремальных ситуациях. Блокируем внешние атаки, выводим из-под административного давления и возвращаем устойчивость вашему делу.
+          Профессиональная юридическая защита «Антигравити» от адвоката Кухарчука Руслана Игоревича. Блокируем внешние атаки, выводим из-под административного и силового давления.
         </p>
         
         <div class="hero-cta-group">
@@ -1424,21 +1386,8 @@
         </div>
       </div>
       
-      <!-- Visual antigravity representation -->
-      <div class="hero-visual" aria-hidden="true">
-        <div class="antigravity-globe-wrapper">
-          <div class="globe-grid"></div>
-          <div class="globe-core"></div>
-          <div class="floating-card-1">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--accent-cyan)" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
-            Защита активов
-          </div>
-          <div class="floating-card-2">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--accent-gold)" stroke-width="2.5"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"></polyline><polyline points="16 7 22 7 22 13"></polyline></svg>
-            Блокирование рисков
-          </div>
-        </div>
-      </div>
+      <!-- Spacer for background photo -->
+      <div class="hero-spacer" aria-hidden="true"></div>
     </div>
   </section>
 
